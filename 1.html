@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kareem Ismail | Portfolio</title>
+  <meta name="description" content="Kareem Ismail — AI & Software Development student focused on healthcare, robotics, and real-world impact." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="noise"></div>
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    <div class="grid"></div>
+  </div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="Home">
+        <span class="logoMark">KI</span>
+        <span class="logoText">
+          <span class="logoName">Kareem Ismail</span>
+          <span class="logoSub">AI • Software Dev • Healthcare</span>
+        </span>
+      </a>
+
+      <nav class="links" id="navLinks">
+        <a class="navLink active" href="#home">Home</a>
+        <a class="navLink" href="#about">About</a>
+        <a class="navLink" href="#education">Education</a>
+        <a class="navLink" href="#experience">Experience</a>
+        <a class="navLink" href="#skills">Skills</a>
+        <a class="navLink" href="#achievements">Achievements</a>
+        <a class="navLink" href="#contact">Contact</a>
+      </nav>
+
+      <div class="navActions">
+        <a class="pillBtn" href="#contact">
+          <span class="pillDot"></span>
+          <span>Open to opportunities</span>
+        </a>
+        <button class="burger" id="burger" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container heroGrid">
+        <div class="heroLeft">
+          <div class="kicker reveal">
+            <span class="kDot"></span>
+            <span class="kText" id="typeTarget">Focused on AI for healthcare & real-world problem solving</span>
+          </div>
+
+          <h1 class="title reveal">
+            Kareem <span class="grad">Ismail</span>
+          </h1>
+
+          <p class="subtitle reveal">
+            Artificial Intelligence &amp; Software Development Student
+          </p>
+
+          <p class="lead reveal delay1">
+            I build AI-powered systems with a strong focus on healthcare applications, robotics,
+            and practical solutions that work in the real world.
+          </p>
+
+          <div class="heroBtns reveal delay2">
+            <a class="btn primary" href="#about">
+              <span>About Me</span><span class="icon">→</span>
+            </a>
+            <a class="btn ghost" href="#experience">Experience</a>
+            <a class="btn glass" href="https://github.com/Kareem559-k" target="_blank" rel="noreferrer">
+              <span>GitHub</span><span class="icon">↗</span>
+            </a>
+            <a class="btn glass" href="https://www.linkedin.com/in/kareem-ismail-476" target="_blank" rel="noreferrer">
+              <span>LinkedIn</span><span class="icon">↗</span>
+            </a>
+          </div>
+
+          <div class="metrics reveal delay3">
+            <div class="metricCard float">
+              <p class="metricBig" id="countProjects">08</p>
+              <p class="metricSmall">Projects / Activities</p>
+            </div>
+            <div class="metricCard float2">
+              <p class="metricBig">Healthcare</p>
+              <p class="metricSmall">Primary Domain</p>
+            </div>
+            <div class="metricCard float3">
+              <p class="metricBig" id="statusRotate">Open to internships</p>
+              <p class="metricSmall">Currently</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="heroRight reveal">
+          <div class="portraitCard tilt" id="tiltCard">
+            <div class="portraitTop">
+              <div class="portraitMedia">
+                <img
+                  src="./Kareem Ismail .jpeg"
+                  alt="Kareem Ismail profile photo"
+                  onerror="this.style.display='none'; document.getElementById('pfFallback').style.display='grid';"
+                />
+                <div class="pfFallback" id="pfFallback" aria-hidden="true">
+                  <div class="pfInner">
+                    <div class="pfLetters">KI</div>
+                    <div class="pfHint">Add profile.jpg</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chips">
+                <span class="chip">AI</span>
+                <span class="chip">Robotics</span>
+                <span class="chip">Healthcare</span>
+              </div>
+            </div>
+
+            <div class="portraitBottom">
+              <div class="row">
+                <div>
+                  <p class="pName">Kareem Ismail</p>
+                  <p class="pRole">AI & Software Development Student</p>
+                </div>
+                <span class="badgePulse">Active</span>
+              </div>
+
+              <div class="miniStats">
+                <div class="mini">
+                  <span class="miniTop">Focus</span>
+                  <span class="miniBottom">AI in Healthcare</span>
+                </div>
+                <div class="mini">
+                  <span class="miniTop">Stack</span>
+                  <span class="miniBottom">Python • JS</span>
+                </div>
+              </div>
+
+              <div class="ctaLine">
+                <span class="spark">✦</span>
+                <span class="ctaText">Research-oriented. Practical. Impact-driven.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sideNote reveal delay2">
+            <span class="sideDot"></span>
+            <p>Clean layout, strong hierarchy, and motion that feels premium.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="scrollHint" aria-hidden="true">
+        <span class="mouse"></span>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>About</h2>
+          <p>Who I am and what I’m building toward.</p>
+        </div>
+
+        <div class="grid2">
+          <article class="card reveal">
+            <h3>Profile</h3>
+            <p>
+              I am Kareem Ismail, a student passionate about artificial intelligence and software development,
+              with a strong focus on healthcare applications and robotics. I enjoy understanding complex problems
+              and transforming them into intelligent, practical solutions.
+            </p>
+            <p>
+              I have been actively involved in robotics clubs, AI and web development bootcamps, and STEM projects
+              that develop both technical and leadership skills. My goal is to contribute to impactful innovations
+              in healthcare technology and intelligent systems.
+            </p>
+            <p>
+              Beyond technical skills, I value research-oriented thinking, continuous learning, and teamwork,
+              and I am constantly seeking challenges that push my knowledge to the next level.
+            </p>
+          </article>
+
+          <aside class="card reveal delay1">
+            <h3>Focus Areas</h3>
+            <div class="tags">
+              <span class="tag">AI in Healthcare</span>
+              <span class="tag">Robotics</span>
+              <span class="tag">Signal Analysis</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Deep Learning</span>
+              <span class="tag">Web & Mobile Apps</span>
+              <span class="tag">Research Thinking</span>
+            </div>
+
+            <div class="hr"></div>
+
+            <h3>Core Principles</h3>
+            <ul class="list">
+              <li>Deep problem understanding</li>
+              <li>Reliable, maintainable systems</li>
+              <li>Teamwork & leadership</li>
+              <li>Continuous learning</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Education</h2>
+          <p>Academic path and serious self-study.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card timeline reveal">
+            <div class="tItem">
+              <span class="tDot"></span>
+              <div>
+                <div class="tRow">
+                  <h3>Obour STEM School</h3>
+                  <span class="tTime">2024 — 2027</span>
+                </div>
+                <p class="muted">
+                  High School Diploma • Grade 11 • GPA: 3.8 • Expected Graduation: 2027
+                </p>
+              </div>
+            </div>
+
+            <div class="tItem">
+              <span class="tDot"></span>
+              <div>
+                <div class="tRow">
+                  <h3>Additional Learning / Self-Study</h3>
+                  <span class="tTime">Ongoing</span>
+                </div>
+                <ul class="bullets">
+                  <li>Calculus (Self-learning, Calculus 2)</li>
+                  <li>Physics (Advanced, Calculus-based)</li>
+                  <li>Physiology (Undergraduate-level OpenStax Rice University)</li>
+                  <li>AI & Web Development (CS & Hack Club bootcamp)</li>
+                  <li>Robotics Club at Obour STEM School</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal delay1">
+            <h3>Snapshot</h3>
+            <div class="kv">
+              <div class="kvRow"><span>School</span><span>Obour STEM</span></div>
+              <div class="kvRow"><span>Track</span><span>STEM</span></div>
+              <div class="kvRow"><span>GPA</span><span>3.8</span></div>
+              <div class="kvRow"><span>Graduation</span><span>2027 (Expected)</span></div>
+            </div>
+            <div class="hr"></div>
+            <p class="muted">Self-study is treated as a real curriculum: math, physics, physiology, and applied AI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE (PRO VERSION) -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Experience</h2>
+          <p>A structured view of leadership, research, projects, and mentoring.</p>
+        </div>
+
+        <!-- Pillars -->
+        <div class="xpGrid4">
+          <article class="card xpCard reveal">
+            <div class="xpTop">
+              <div class="xpIcon">👑</div>
+              <div>
+                <h3 class="xpTitle">Leadership & Clubs</h3>
+                <p class="muted small">Leading teams, organizing workshops, and driving initiatives.</p>
+              </div>
+            </div>
+            <ul class="fancyList">
+              <li><span class="liIcon">▸</span>CEO of Obour Robotics Club — leading teams to design, program, and compete with autonomous robots.</li>
+              <li><span class="liIcon">▸</span>Head of Physics Club — organizing workshops and mentoring students in advanced physics concepts.</li>
+              <li><span class="liIcon">▸</span>President of AI & Robotics initiatives — planning and executing STEM projects with clear goals and timelines.</li>
+              <li><span class="liIcon">▸</span>Mentoring students in robotics, AI, and competitions to strengthen both technical and soft skills.</li>
+            </ul>
+          </article>
+
+          <article class="card xpCard reveal delay1">
+            <div class="xpTop">
+              <div class="xpIcon">🧠</div>
+              <div>
+                <h3 class="xpTitle">AI & Research</h3>
+                <p class="muted small">Applying ML/DL with a focus on accuracy and real-world value.</p>
+              </div>
+            </div>
+            <ul class="fancyList">
+              <li><span class="liIcon">▸</span>Developing AI models for healthcare and medical signal analysis with emphasis on reliability and evaluation.</li>
+              <li><span class="liIcon">▸</span>Applying deep learning and machine learning techniques to complex problems using real-world data.</li>
+              <li><span class="liIcon">▸</span>Explaining AI concepts and technical solutions to peers to simplify challenging topics.</li>
+              <li><span class="liIcon">▸</span>Continuous self-learning and experimentation with algorithms, datasets, and model improvements.</li>
+            </ul>
+          </article>
+
+          <article class="card xpCard reveal delay2">
+            <div class="xpTop">
+              <div class="xpIcon">🛠️</div>
+              <div>
+                <h3 class="xpTitle">STEM & Technical Projects</h3>
+                <p class="muted small">Robotics, embedded systems, and software delivery.</p>
+              </div>
+            </div>
+            <ul class="fancyList">
+              <li><span class="liIcon">▸</span>Robotics competitions — designing autonomous robots, integrating sensors, and implementing control logic.</li>
+              <li><span class="liIcon">▸</span>AI-based healthcare modeling — predictive modeling and signal analysis workflows.</li>
+              <li><span class="liIcon">▸</span>Web & mobile applications — building user-friendly apps using Flutter, HTML, CSS, and JavaScript.</li>
+              <li><span class="liIcon">▸</span>Arduino & Raspberry Pi prototypes — embedded systems and smart, testable demos.</li>
+            </ul>
+          </article>
+
+          <article class="card xpCard reveal delay3">
+            <div class="xpTop">
+              <div class="xpIcon">🎯</div>
+              <div>
+                <h3 class="xpTitle">Mentoring & Outreach</h3>
+                <p class="muted small">Teaching, workshops, and community impact.</p>
+              </div>
+            </div>
+            <ul class="fancyList">
+              <li><span class="liIcon">▸</span>Teaching 1000+ students STEM concepts, AI basics, and robotics programming.</li>
+              <li><span class="liIcon">▸</span>Organizing workshops, hackathons, and school-wide STEM events.</li>
+              <li><span class="liIcon">▸</span>Leading peer-teaching sessions to improve coding, AI understanding, and problem-solving skills.</li>
+              <li><span class="liIcon">▸</span>Building a culture of learning through structured mentoring and practical sessions.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Experience Summary Strip -->
+        <div class="xpStrip reveal">
+          <div class="xpStripLeft">
+            <h3>Summary</h3>
+            <p class="muted">
+              A leadership-driven profile with research-minded AI development, strong robotics practice,
+              and measurable outreach impact.
+            </p>
+          </div>
+          <div class="xpStripRight">
+            <span class="pill3">Leadership</span>
+            <span class="pill3">AI Research</span>
+            <span class="pill3">Robotics</span>
+            <span class="pill3">Mentorship</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Skills</h2>
+          <p>Technical stack, tools, and soft skills.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="card reveal">
+            <h3>Programming</h3>
+
+            <div class="skill">
+              <div class="skillRow"><span>Python</span><span>Advanced</span></div>
+              <div class="bar"><span data-fill="88"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skillRow"><span>HTML</span><span>Intermediate</span></div>
+              <div class="bar"><span data-fill="70"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skillRow"><span>CSS</span><span>Intermediate</span></div>
+              <div class="bar"><span data-fill="68"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skillRow"><span>JavaScript</span><span>Intermediate</span></div>
+              <div class="bar"><span data-fill="66"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skillRow"><span>C++</span><span>Beginner</span></div>
+              <div class="bar"><span data-fill="42"></span></div>
+            </div>
+          </div>
+
+          <div class="card reveal delay1">
+            <h3>Tools & Tech</h3>
+            <div class="tags">
+              <span class="tag strong">GitHub — Advanced</span>
+              <span class="tag strong">VS Code — Advanced</span>
+              <span class="tag strong">Jupyter — Advanced</span>
+              <span class="tag">Flutter — Intermediate</span>
+              <span class="tag">TensorFlow / PyTorch — Intermediate</span>
+              <span class="tag">Arduino / Raspberry Pi — Intermediate</span>
+              <span class="tag">Figma / UI Tools — Beginner/Intermediate</span>
+            </div>
+          </div>
+
+          <div class="card reveal delay2">
+            <h3>Soft Skills</h3>
+            <ul class="list">
+              <li>Problem Solving</li>
+              <li>Research Thinking</li>
+              <li>Time Management</li>
+              <li>Teamwork & Collaboration</li>
+              <li>Leadership</li>
+            </ul>
+            <div class="hr"></div>
+            <p class="muted">Soft skills are what make technical work succeed inside real teams.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS (PRO VERSION) -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Achievements</h2>
+          <p>Recognition, awards, and measurable impact.</p>
+        </div>
+
+        <!-- Achievement dashboard -->
+        <div class="achDash reveal">
+          <div class="achStat">
+            <div class="achNum" data-count="1000">0</div>
+            <div class="achLbl">Students Reached</div>
+            <div class="achSub">Mentoring • workshops • outreach</div>
+          </div>
+          <div class="achStat">
+            <div class="achNum" data-count="12">0</div>
+            <div class="achLbl">Competitions</div>
+            <div class="achSub">STEM & robotics events</div>
+          </div>
+          <div class="achStat">
+            <div class="achNum" data-count="8">0</div>
+            <div class="achLbl">Projects</div>
+            <div class="achSub">AI • robotics • apps</div>
+          </div>
+          <div class="achStat">
+            <div class="achNum" data-count="4">0</div>
+            <div class="achLbl">Leadership Roles</div>
+            <div class="achSub">Club leadership & initiatives</div>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3>Recognition</h3>
+            <div class="awardGrid">
+              <div class="awardCard shimmer">
+                <div class="awardIcon">🏅</div>
+                <div class="awardText">
+                  <div class="awardTitle">ISEF Finalist</div>
+                  <div class="awardDesc">Participant and finalist in the International Science and Engineering Fair.</div>
+                </div>
+              </div>
+
+              <div class="awardCard shimmer">
+                <div class="awardIcon">🤖</div>
+                <div class="awardText">
+                  <div class="awardTitle">Robotics Competition Awards</div>
+                  <div class="awardDesc">Multiple awards in national robotics competitions.</div>
+                </div>
+              </div>
+
+              <div class="awardCard shimmer">
+                <div class="awardIcon">🧪</div>
+                <div class="awardText">
+                  <div class="awardTitle">Research-Oriented Projects</div>
+                  <div class="awardDesc">Ongoing AI research with real-world applications.</div>
+                </div>
+              </div>
+
+              <div class="awardCard shimmer">
+                <div class="awardIcon">👑</div>
+                <div class="awardText">
+                  <div class="awardTitle">Leadership Recognition</div>
+                  <div class="awardDesc">Recognized for leadership in physics and robotics initiatives.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal delay1">
+            <h3>Highlights</h3>
+            <ul class="fancyList">
+              <li><span class="liIcon">▸</span>Active contribution to AI and robotics communities at school and online.</li>
+              <li><span class="liIcon">▸</span>Strong mentoring track record with structured workshops and peer-teaching sessions.</li>
+              <li><span class="liIcon">▸</span>Building systems with an emphasis on reliability, evaluation, and impact.</li>
+              <li><span class="liIcon">▸</span>Consistent growth across technical depth and leadership execution.</li>
+            </ul>
+
+            <div class="hr"></div>
+
+            <div class="softCallout">
+              <div class="softIcon">✦</div>
+              <div>
+                <div class="softTitle">Professional signal</div>
+                <div class="muted small">This section is designed to communicate credibility without oversharing sensitive project details.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Contact</h2>
+          <p>Let’s build something real.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3>Direct</h3>
+
+            <div class="contactBlock">
+              <div class="label">Email</div>
+              <a class="link" href="mailto:kareemkhdar@gmail.com">kareemkhdar@gmail.com</a>
+              <a class="link" href="mailto:kareem.2124071@stemobour.moe.edu.eg">kareem.2124071@stemobour.moe.edu.eg</a>
+            </div>
+
+            <div class="contactBlock">
+              <div class="label">Phone</div>
+              <a class="link" href="tel:+2001021888752">+20 01021888752</a>
+            </div>
+
+            <div class="contactBlock">
+              <div class="label">Profiles</div>
+              <a class="link" href="https://github.com/Kareem559-k" target="_blank" rel="noreferrer">GitHub Profile</a>
+              <a class="link" href="https://www.linkedin.com/in/kareem-ismail-476" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+            </div>
+          </div>
+
+          <div class="card reveal delay1">
+            <h3>Message</h3>
+
+            <form id="contactForm" class="form" novalidate>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+                <small class="err" data-err="name"></small>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                <small class="err" data-err="email"></small>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                <small class="err" data-err="message"></small>
+              </div>
+
+              <button class="btn primary full" type="submit">
+                <span>Send</span><span class="icon">→</span>
+              </button>
+
+              <p class="muted small">This opens your email client (safe & simple). Add backend later if needed.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container foot">
+        <p>© <span id="year"></span> Kareem Ismail. All rights reserved.</p>
+        <a class="toTop" href="#home" aria-label="Back to top">↑</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
